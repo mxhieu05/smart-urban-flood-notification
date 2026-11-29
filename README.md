@@ -27,9 +27,12 @@ This academic project focuses on the analysis and design of the proposed informa
 - Non-functional requirements
 - Business rules
 
-## Design Report
+## Project Documentation
 
-[Read the full academic design report (PDF)](docs/project-report.pdf). The 28-page report is in Vietnamese and opens with an English project summary. It includes the proposed architecture, data model, reporting and moderation workflows, and interface wireframes.
+- [English design report](docs/project-report.md) — requirements, architecture, data model, reporting and moderation workflows, and interface design.
+- [Vietnamese academic report (28-page PDF)](docs/project-report.pdf) — full course report, with an English project summary.
+- [System diagrams](diagrams/) — architecture, use cases, data models, and sequences.
+- [Interface wireframes](assets/images/interface-wireframes.png) — the four proposed screens, illustrated with sample data.
 
 ## Project Status
 

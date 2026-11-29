@@ -1,10 +1,15 @@
 # System Diagrams
 
-This directory contains diagrams illustrating the
-analysis and design of the proposed system.
+These diagrams accompany the [English design report](../docs/project-report.md).
 
-Planned diagrams:
-- System Architecture
-- Use Case Diagram
-- Entity Relationship Diagram (ERD)
-- Sequence Diagrams
+| Diagram | Design view |
+| --- | --- |
+| [System architecture](system-architecture.png) | Mobile app, admin dashboard, shared API, and data store |
+| [Functional decomposition](functional-decomposition.png) | Account access and the resident and admin functions |
+| [Use-case diagram](use-case-diagram.png) | System boundary, roles, and user-facing functions |
+| [Entity relationship diagram](erd.png) | Conceptual entities and cardinalities |
+| [Logical data model](logical-data-model.png) | Proposed relational tables and primary and foreign keys |
+| [Reporting sequence](sequence-diagram.png) | UC06, submitting a flood report |
+| [Moderation sequence](moderation-sequence-diagram.png) | UC07, reviewing a flood report |
+
+See [interface wireframes](../assets/images/interface-wireframes.png) for the four proposed screens.

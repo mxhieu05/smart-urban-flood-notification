@@ -1,5 +1,7 @@
 # Project Documentation
 
-This directory contains the academic project report
-and supporting documentation for the Smart Urban Flood
-Notification System.
+- [English design report](project-report.md)
+- [Vietnamese academic report (28-page PDF)](project-report.pdf)
+- [Technical references](references.md)
+- [System diagrams](../diagrams/)
+- [Interface wireframes](../assets/images/interface-wireframes.png)
