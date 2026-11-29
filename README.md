@@ -29,7 +29,7 @@ This academic project focuses on the analysis and design of the proposed informa
 
 ## Project Documentation
 
-- [English design report (11-page PDF)](docs/project-report-en.pdf) — portfolio edition covering requirements, architecture, the data model, workflows, and interface design.
+- [English design report (13-page PDF)](docs/project-report-en.pdf) — portfolio edition covering requirements, architecture, the data model, workflows, and interface design.
 - [Original Vietnamese course report (28-page PDF)](docs/project-report-original-vi.pdf).
 - [System diagrams](diagrams/) — architecture, use cases, data models, and sequences.
 - [Interface wireframes](assets/images/interface-wireframes.png) — the four proposed screens, illustrated with sample data.
