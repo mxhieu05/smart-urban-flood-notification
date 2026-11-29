@@ -29,8 +29,8 @@ This academic project focuses on the analysis and design of the proposed informa
 
 ## Project Documentation
 
-- [English design report](docs/project-report.md) — requirements, architecture, data model, reporting and moderation workflows, and interface design.
-- [Vietnamese academic report (28-page PDF)](docs/project-report.pdf) — full course report, with an English project summary.
+- [English design report (11-page PDF)](docs/project-report-en.pdf) — portfolio edition covering requirements, architecture, the data model, workflows, and interface design.
+- [Original Vietnamese course report (28-page PDF)](docs/project-report-original-vi.pdf).
 - [System diagrams](diagrams/) — architecture, use cases, data models, and sequences.
 - [Interface wireframes](assets/images/interface-wireframes.png) — the four proposed screens, illustrated with sample data.
 

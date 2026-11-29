@@ -1,6 +1,6 @@
 # System Diagrams
 
-These diagrams accompany the [English design report](../docs/project-report.md).
+These diagrams accompany the [English design report (PDF)](../docs/project-report-en.pdf).
 
 | Diagram | Design view |
 | --- | --- |

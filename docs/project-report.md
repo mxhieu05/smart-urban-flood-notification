@@ -7,7 +7,7 @@
 
 This project proposes a community-based information system that helps residents report urban flooding, view affected locations, receive nearby alerts, and consider alternative routes. A report contains a GPS position, a field photo, and a severity level. The system groups eligible reports by area and uses a time-based threshold to decide whether a community flood event should appear on the map. Administrators review evidence, manage reports and flood locations, and can remove a report from the evidence supporting an event.
 
-This English edition presents the requirements, design decisions, data model, workflows, and interface concepts from the [Vietnamese academic report](project-report.pdf). The technology stack and interfaces are proposed. The repository contains design documentation and illustrative scenarios.
+This English edition presents the requirements, design decisions, data model, workflows, and interface concepts from the [original Vietnamese course report](project-report-original-vi.pdf). The technology stack and interfaces are proposed. The repository contains design documentation and illustrative scenarios.
 
 ## 1. Introduction
 
