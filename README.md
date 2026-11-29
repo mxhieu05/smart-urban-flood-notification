@@ -27,6 +27,10 @@ This academic project focuses on the analysis and design of the proposed informa
 - Non-functional requirements
 - Business rules
 
+## Design Report
+
+[Read the full academic design report (PDF)](docs/project-report.pdf). The 28-page report is in Vietnamese and opens with an English project summary. It includes the proposed architecture, data model, reporting and moderation workflows, and interface wireframes.
+
 ## Project Status
 
 **Type:** Academic Project — Systems Analysis and Design
