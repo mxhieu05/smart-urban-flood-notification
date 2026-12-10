@@ -1,4 +1,5 @@
-# Project Assets
+# Project assets
 
-- [Interface wireframes](images/interface-wireframes.png) illustrate the proposed report submission, moderation, flood map, and analytics screens. The figures use sample data.
-- See [system diagrams](../diagrams/) for architecture, data modeling, and workflows.
+The [December 2026 portfolio report](../docs/portfolio-report-2026-12.pdf) shows the updated resident and administrator mockups: the report form, submission receipt, evidence review, and moderation result. The screens use illustrative data.
+
+The [November wireframe image](images/interface-wireframes.png) is retained as part of the earlier portfolio snapshot.

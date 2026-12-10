@@ -1,58 +1,24 @@
 # Smart Urban Flood Notification System
 
-An academic Systems Analysis and Design project proposing an intelligent system for urban flood information, community reporting, and notification.
+An academic **Information Systems Analysis and Design** project from Saigon Technology University. The proposed system helps residents report urban flooding with GPS and a photo, and gives administrators a way to review the evidence and decide what remains visible on the map.
 
-## Project Overview
+## Current design portfolio · December 2026
 
-Urban flooding can disrupt transportation, affect public safety, and make it difficult for residents to identify safe routes.
+- [Read the English portfolio report (PDF)](docs/portfolio-report-2026-12.pdf) for the architecture, data model, workflows, test scenarios, and four interface mockups.
+- [Read the design in Markdown](docs/project-report.md) for the detailed rules and expected behavior.
+- [Open or download the StarUML project](diagrams/urban-flood-design-2026-12.mdj) for the editable architecture, UML, and data diagrams.
 
-This project proposes a system that centralizes urban flood information and helps residents access updates about flooded areas.
+### How the workflow works
 
-The proposed system focuses on community-based flood reporting, location-based notifications, and supporting information for route planning.
+1. A resident submits GPS coordinates, severity, and a field photo. Retrying the same request after a lost response returns the existing report if it has already been saved.
+2. An episode can appear on the map after qualifying reports from three distinct accounts within 30 minutes. It expires two hours after its last qualifying update.
+3. An administrator reviews the evidence. If a decision invalidates a report, the system recalculates eligibility. The dashboard shows the report outcome, episode visibility, and account’s reporting privileges separately.
 
-## Proposed System Features
+The project is a systems design proposal. Its interface screens use illustrative data. The evaluation section describes expected outcomes and a proposed performance exercise.
 
-- **Flood Reporting:** Residents can submit reports about flooded locations.
-- **Flood Notifications:** The system proposes notifying users about nearby flood incidents.
-- **Flood Information Management:** Administrators can review community reports and manage flood-related information.
-- **Route Awareness:** The system proposes helping users identify routes that may be affected by flooding.
+## November 2026 snapshot
 
-## Project Scope
+The earlier [English report](docs/project-report-en.pdf), [Vietnamese course-report snapshot](docs/project-report-original-vi.pdf), [diagram PNGs](diagrams/), and [wireframes](assets/images/interface-wireframes.png) remain available. They document the earlier model, which separated a flood location from its events. The December design uses an episode with a representative location and adds request deduplication and a separate review history.
 
-This academic project focuses on the analysis and design of the proposed information system, including:
-
-- Problem analysis and system overview
-- Stakeholder and system actor identification
-- Functional requirements
-- Non-functional requirements
-- Business rules
-
-## Project Documentation
-
-- [English design report (28-page PDF)](docs/project-report-en.pdf) — portfolio edition covering requirements, architecture, the data model, workflows, and interface design.
-- [Original Vietnamese course report (28-page PDF)](docs/project-report-original-vi.pdf).
-- [System diagrams](diagrams/) — architecture, use cases, data models, and sequences.
-- [Interface wireframes](assets/images/interface-wireframes.png) — the four proposed screens, illustrated with sample data.
-
-## Project Status
-
-**Type:** Academic Project — Systems Analysis and Design
-
-**Status:** Analysis and design documentation.
-
-This repository documents a proposed system. It does not contain an implemented software application, deployed service, or trained machine learning model.
-
-## Project Contributors
-
-- Mai Xuan Hieu
-- Vo Van Hoai
-
-## Project Maintainer
-
-Mai Xuan Hieu
-
-## Institution
-
-Saigon Technology University (STU)
-
-2026
+**Project team:** Mai Xuan Hieu and Vo Van Hoai  
+**Repository maintainer:** Mai Xuan Hieu
