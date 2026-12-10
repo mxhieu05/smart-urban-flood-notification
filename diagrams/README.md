@@ -1,11 +1,10 @@
 # System diagrams
 
-The [December 2026 StarUML model](urban-flood-design-2026-12.mdj) contains eleven editable diagrams covering architecture, functional decomposition, use cases, data modeling, submission, and moderation. The [December portfolio report](../docs/portfolio-report-2026-12.pdf) includes a readable architecture and data overview plus the updated interface flow.
+The [editable StarUML model](smart-urban-flood-design-en.mdj) contains the same 11 diagrams used in the [complete English report](../docs/project-report-en.pdf). The PNG previews are StarUML exports.
 
-## November 2026 diagram exports
-
-These figures accompany the [November English report](../docs/project-report-en.pdf).
-
-- [Architecture](system-architecture.png), [functional decomposition](functional-decomposition.png), and [overall use cases](use-case-diagram.png)
-- [Conceptual ERD](erd.png) and [logical data model](logical-data-model.png)
-- [Report submission sequence](sequence-diagram.png) and [moderation sequence](moderation-sequence-diagram.png)
+| Report section | Diagrams |
+| --- | --- |
+| Chapter 4 · Proposed solution | [System architecture](system-architecture.png), [functional decomposition](functional-decomposition.png), [system use cases](use-case-diagram.png) |
+| Chapter 5 · Data design | [Conceptual ERD](erd.png), [logical data model](logical-data-model.png) |
+| Chapter 6 · Flood reporting | [Functional decomposition](reporting-functions.png), [detailed use case](reporting-use-case.png), [sequence diagram](sequence-diagram.png) |
+| Chapter 7 · Report moderation | [Functional decomposition](moderation-functions.png), [detailed use case](moderation-use-case.png), [sequence diagram](moderation-sequence-diagram.png) |

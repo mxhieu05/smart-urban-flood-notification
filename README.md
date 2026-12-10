@@ -1,24 +1,30 @@
 # Smart Urban Flood Notification System
 
-An academic **Information Systems Analysis and Design** project from Saigon Technology University. The proposed system helps residents report urban flooding with GPS and a photo, and gives administrators a way to review the evidence and decide what remains visible on the map.
+A systems analysis and design project for community flood reporting in Ho Chi Minh City. It explores how field reports become map information, how moderators correct the record, and how residents receive alerts or consider alternate routes.
 
-## Current design portfolio · December 2026
+**[Read the complete English design report (PDF, 30 pages)](docs/project-report-en.pdf)**
 
-- [Read the English portfolio report (PDF)](docs/portfolio-report-2026-12.pdf) for the architecture, data model, workflows, test scenarios, and four interface mockups.
-- [Read the design in Markdown](docs/project-report.md) for the detailed rules and expected behavior.
-- [Open or download the StarUML project](diagrams/urban-flood-design-2026-12.mdj) for the editable architecture, UML, and data diagrams.
+![Illustrative street network with highlighted flood points](assets/cover.png)
 
-### How the workflow works
+## How the design works
 
-1. A resident submits GPS coordinates, severity, and a field photo. Retrying the same request after a lost response returns the existing report if it has already been saved.
-2. An episode can appear on the map after qualifying reports from three distinct accounts within 30 minutes. It expires two hours after its last qualifying update.
-3. An administrator reviews the evidence. If a decision invalidates a report, the system recalculates eligibility. The dashboard shows the report outcome, episode visibility, and account’s reporting privileges separately.
+1. **Submit evidence.** A resident sends a GPS location, a field photo, and a severity level. The app keeps the same request ID when retrying a submission with unchanged data.
+2. **Decide what appears on the map.** Reports are grouped within 100 m of a representative point. A community point can be published when at least three distinct accounts have eligible reports in an inclusive 30-minute window. It expires two hours after the last eligible report.
+3. **Review and correct reports.** An administrator reviews the photo, location, and history. When a report is ruled ineligible, the system reassesses whether the point still qualifies. The moderation history preserves the reason for the decision.
+4. **Use the current information.** The map, in-session proximity alerts, and route suggestions use currently published flood points. Route suggestions depend on available map and flood data.
 
-The project is a systems design proposal. Its interface screens use illustrative data. The evaluation section describes expected outcomes and a proposed performance exercise.
+## Explore the project
 
-## November 2026 snapshot
+| Material | What it covers |
+| --- | --- |
+| [Full English report](docs/project-report-en.pdf) | Eight chapters covering the problem, requirements, related systems, proposed solution, data design, reporting, moderation, and interface design. |
+| [System diagrams and editable StarUML model](diagrams/README.md) | Architecture, use cases, conceptual and logical data models, and reporting and moderation sequences. |
+| [Interface mockups](assets/README.md) | Four English screens that follow a single simulated report from submission to review. |
 
-The earlier [English report](docs/project-report-en.pdf), [Vietnamese course-report snapshot](docs/project-report-original-vi.pdf), [diagram PNGs](diagrams/), and [wireframes](assets/images/interface-wireframes.png) remain available. They document the earlier model, which separated a flood location from its events. The December design uses an episode with a representative location and adds request deduplication and a separate review history.
+## Project scope
 
-**Project team:** Mai Xuan Hieu and Vo Van Hoai  
-**Repository maintainer:** Mai Xuan Hieu
+The proposed architecture combines a React Native mobile app, a React administration dashboard, a Node.js and Express API, and MySQL. The deliverables are design documentation, UML models, and interface prototypes. The test cases describe expected results for a future implementation.
+
+- **Project authors** Mai Xuân Hiếu and Võ Văn Hoài
+- **Faculty supervisor** Lê Thị Mỹ Dung
+- **Institution** Saigon Technology University (STU), Faculty of Information Technology, 2026
