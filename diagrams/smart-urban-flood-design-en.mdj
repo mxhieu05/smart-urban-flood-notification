@@ -1,7 +1,7 @@
 {
   "_type": "Project",
   "_id": "f8a5b49765c84ce1a71f16dfa3122c2f",
-  "name": "Smart Urban Flood Alert System",
+  "name": "Smart Urban Flood Notification System",
   "documentation": "RB01 (BR01, FR03) — A report must include a reporter, valid GPS coordinates, a field photo, a severity level, and the time it was received. Store the photo reference. Proposed severity levels are ANKLE DEPTH, HALF-WHEEL DEPTH, and ENGINE STALL.\nRB02 (BR02) — Attach the report to the nearest awaiting or published point within 100 m, or create a candidate if no point qualifies. At time t, count distinct accounts with eligible reports in [t − 30 minutes, t]. Pending reports that pass input validation may count. Exclude rejected, false, and removed reports.\nRB03 (BR02, BR03) — When a report becomes ineligible, reassess the publication window. If fewer than three qualified accounts remain, return the community point to awaiting confirmation and evaluate the current window. Stop new alerts while the point is hidden. The point expires exactly two hours after its latest eligible report. A subsequent episode gets a new ID. Administrators close manual points.\nRB04 (BR04) — When five distinct false reports accumulate in a cycle, suspend reporting from StartsAt up to, but excluding, EndsAt. At EndsAt, the suspension expires and a new cycle starts. Count only false-report decisions still in effect within that cycle. Soft deletion preserves the underlying decision.\nRB05 (BR05, FR06, FR07, FR09) — Only administrators may record decisions, soft-delete reports, manage flood points, or lock and unlock accounts. The most recent review supplies the current decision. Soft deletion is an event that hides the report and removes it from the publication threshold.\nRB06 (FR01, FR08, NFR03) — Usernames must be unique, and passwords are stored as salted hashes. Report GPS coordinates and detailed photos are restricted to authorized parties. Foreign keys reference existing records. Statistics use area and timestamps.\nRB07 (FR03) — Each RequestID creates at most one report. The backend looks up the reporter and the unique request ID. If the transaction was committed, retrying with the same ID returns the existing report ID. A new submission uses a new UUID.",
   "ownedElements": [
     {
@@ -2202,7 +2202,7 @@
             {
               "_id": "27183f1fd2a046e7bf90d219f0a7f407",
               "_type": "MMNode",
-              "name": "Smart Urban Flood Alert System",
+              "name": "Smart Urban Flood Notification System",
               "_parent": {
                 "$ref": "32a6d75107ab4a35af4312e3ee73d863"
               }
@@ -6541,7 +6541,7 @@
         {
           "_id": "850f8867009f4624ba7e606b1552b2dd",
           "_type": "UMLUseCaseSubject",
-          "name": "Smart Urban Flood Alert System",
+          "name": "Smart Urban Flood Notification System",
           "_parent": {
             "$ref": "e669db71331140809addf6a374a70001"
           },
@@ -11265,7 +11265,7 @@
         {
           "_id": "013c31015c0d4c86a2c00994186cf3b1",
           "_type": "UMLUseCaseSubject",
-          "name": "Smart Urban Flood Alert System",
+          "name": "Smart Urban Flood Notification System",
           "_parent": {
             "$ref": "27c3ac7ee2f3404f97a7f0a9a099a45f"
           },
@@ -14890,7 +14890,7 @@
         {
           "_id": "c99c69f373ae4aa4b1931e27017b25b1",
           "_type": "UMLUseCaseSubject",
-          "name": "Smart Urban Flood Alert System",
+          "name": "Smart Urban Flood Notification System",
           "_parent": {
             "$ref": "6e5835a8bbce44a09431a08ad8a687f1"
           },
